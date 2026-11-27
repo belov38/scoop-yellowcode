@@ -13,7 +13,7 @@
     "bin": "yellowcode.exe",
     "shortcuts": [
         [
-            "yellowcode-desktop.exe",
+            "yellowcode.exe",
             "Yellowcode"
         ]
     ],
