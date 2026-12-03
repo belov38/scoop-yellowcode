@@ -1,13 +1,13 @@
 {
-    "version": "0.1.0-alpha.38",
+    "version": "0.1.0-alpha.39",
     "description": "Yellowcode: viewer and CLI for 1C configurations and file databases",
     "homepage": "https://yellowcode.dev",
     "license": "MIT OR Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/belov38/yellowcode/releases/download/v0.1.0-alpha.38/Yellowcode-0.1.0-alpha.38-windows-x64-portable.zip",
-            "hash": "bb19ed4b56b7b29ac70dda0a5aa759f79951904d59a1fd7cb47f0a33aeec0796",
-            "extract_dir": "Yellowcode-0.1.0-alpha.38-windows-x64-portable"
+            "url": "https://github.com/belov38/yellowcode/releases/download/v0.1.0-alpha.39/Yellowcode-0.1.0-alpha.39-windows-x64-portable.zip",
+            "hash": "fecbf1018c87845e48be21b23c6ecd0e360995fc9f6708e06facb51553c62b66",
+            "extract_dir": "Yellowcode-0.1.0-alpha.39-windows-x64-portable"
         }
     },
     "bin": "yellowcode.exe",
